@@ -52,7 +52,7 @@ export default function DentalHero3D() {
   const [contextLost, setContextLost] = useState(false);
 
   useEffect(() => {
-    const m = window.matchMedia('(max-width: 860px)');
+    const m = window.matchMedia('(max-width: 1024px)');
     const r = window.matchMedia('(prefers-reduced-motion: reduce)');
     const sync = () => { setMobile(m.matches); setStill(r.matches); };
     sync();

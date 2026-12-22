@@ -95,19 +95,6 @@ export default function DentalHero() {
         <div className="dental-hero-grid">
           {/* LEFT COLUMN (~48%) */}
           <div className="dental-hero-left">
-            <motion.div
-              className="dental-hero-badge"
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4 }}
-            >
-              <MapPin size={14} style={{ color: '#1765E8', flexShrink: 0 }} />
-              <span>BEST DENTAL CLINIC IN DELHI &bull; SAGARPUR EAST</span>
-              <span className="dental-hero-open-pill">
-                <span className="dental-hero-open-dot" />
-                OPEN NOW
-              </span>
-            </motion.div>
 
             <motion.h1
               className="dental-hero-title"
