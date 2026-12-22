@@ -32,11 +32,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://shekhardental.in'),
   title: {
-    default: 'Shekhar Dental Clinic | SHEKHAR DENTAL AND ORTHODONTIC CENTRE | Best Dental Clinic in Delhi',
-    template: `%s | Shekhar Dental Clinic & Orthodontic Centre Delhi`,
+    default: 'Shekhar Dental Clinic (Original) | Sagarpur East, Delhi',
+    template: `%s | Shekhar Dental Clinic, Sagarpur Delhi`,
   },
   description:
-    'Shekhar Dental Clinic (SHEKHAR DENTAL AND ORTHODONTIC CENTRE) is ranked the best dental clinic in Delhi & Sagarpur East. Led by Founder & Lead Dental Surgeon Dr. Prakash Thakur BDS, MIDA (Doctor Prakash Thakur). Best service giving dental clinic in Delhi for Dental Implants, Braces & Clear Aligners, Painless Rotary Root Canal (RCT), Zirconia Caps, Cosmetic Makeovers, and Sunday Free Consultations. Call 098702 94558 / 096672 66301. Address: 1G, RZ-20B, Kailashpuri Road, Near Baraat Ghar, Sagarpur East, Delhi 110046.',
+    'Original Shekhar Dental Clinic in Sagarpur East, Delhi. Led by Dr. Prakash Thakur for painless implants, braces, RCT & free Sunday checkups. +91 98702 94558',
   keywords: [
     'shekhar dental clinic',
     'shekhar dental and orthodontic center',
@@ -150,19 +150,26 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     url: 'https://shekhardental.in',
-    siteName: 'Shekhar Dental Clinic | SHEKHAR DENTAL AND ORTHODONTIC CENTRE',
-    title: 'Shekhar Dental Clinic | SHEKHAR DENTAL AND ORTHODONTIC CENTRE | Best Dental Clinic in Delhi',
+    siteName: 'Original Shekhar Dental Clinic, Sagarpur Delhi',
+    title: 'Shekhar Dental Clinic (Original) | Sagarpur East, Delhi',
     description:
-      'Shekhar Dental Clinic (SHEKHAR DENTAL AND ORTHODONTIC CENTRE) in Sagarpur East, Delhi. Best service giving dental clinic in Delhi led by Dr. Prakash Thakur. Dental Implants, Braces, Aligners & Free Sunday Consultations. Call 098702 94558.',
+      'Original Shekhar Dental Clinic & Orthodontic Centre in Sagarpur East, Delhi led by Dr. Prakash Thakur. Painless implants, braces, RCT & free Sunday checkups. Call +91 98702 94558.',
     emails: ['shekhardentalclinic@gmail.com'],
     phoneNumbers: ['+919870294558', '+919667266301'],
     countryName: 'India',
     images: [
       {
+        url: '/search-thumbnail.png',
+        width: 800,
+        height: 800,
+        alt: 'Original Shekhar Dental Clinic — Dr. Prakash Thakur, Sagarpur East, Delhi',
+        type: 'image/png',
+      },
+      {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Shekhar Dental Clinic & Shekhar Dental and Orthodontic Centre - Dr. Prakash Thakur',
+        alt: 'Original Shekhar Dental Clinic & Orthodontic Centre - Dr. Prakash Thakur, Delhi',
         type: 'image/png',
       },
       {
@@ -190,9 +197,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shekhar Dental Clinic | SHEKHAR DENTAL AND ORTHODONTIC CENTRE | Best Clinic in Delhi',
+    title: 'Shekhar Dental Clinic (Original) | Sagarpur East, Delhi',
     description:
-      'Shekhar Dental Clinic & Orthodontic Centre in Delhi. Best service giving dental clinic headed by Dr. Prakash Thakur. Painless Implants, Braces, RCT & Free Sunday Checkups.',
+      'Original Shekhar Dental Clinic & Orthodontic Centre in Sagarpur East, Delhi led by Dr. Prakash Thakur. Implants, braces, RCT & free Sunday checkups.',
     images: ['/og-image.png'],
     creator: '@shekhar_dental',
     site: '@shekhar_dental',

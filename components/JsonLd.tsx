@@ -108,9 +108,14 @@ export default function JsonLd() {
     url: baseUrl,
     logo: `${baseUrl}/logo.png`,
     image: [
-      `${baseUrl}/background.webp`, `${baseUrl}/logo.png`,
-      `${baseUrl}/gallery/dental_procedure.webp`, `${baseUrl}/gallery/implant_procedure.webp`,
-      `${baseUrl}/gallery/orthodontic.webp`, `${baseUrl}/gallery/cosmetic.webp`
+      `${baseUrl}/search-thumbnail.png`,
+      `${baseUrl}/og-image.png`,
+      `${baseUrl}/background.webp`,
+      `${baseUrl}/logo.png`,
+      `${baseUrl}/gallery/dental_procedure.webp`,
+      `${baseUrl}/gallery/implant_procedure.webp`,
+      `${baseUrl}/gallery/orthodontic.webp`,
+      `${baseUrl}/gallery/cosmetic.webp`
     ],
     telephone: clinicInfo.phoneNumbers.map((p) => p.value),
     email: clinicInfo.email,
@@ -310,7 +315,31 @@ export default function JsonLd() {
     },
     speakable: {
       '@type': 'SpeakableSpecification',
-      cssSelector: ['.ai-entity-summary', 'h1', 'h2', '.section-header p', '.subpage-banner h1', '.subpage-banner p', '.ai-quick-facts']
+      cssSelector: ['.dental-hero-title', '.dental-hero-description', '.ai-entity-summary', 'h1', 'h2', '.section-header p', '.subpage-banner h1', '.subpage-banner p', '.ai-quick-facts']
+    }
+  };
+
+  const homeWebPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${baseUrl}/#webpage`,
+    url: baseUrl,
+    name: 'Shekhar Dental Clinic (Original) | Sagarpur East, Delhi',
+    description: 'Original Shekhar Dental Clinic & Orthodontic Centre in Sagarpur East, New Delhi, led by Dr. Prakash Thakur (BDS, MIDA). Painless dental implants, braces, clear aligners, rotary RCT, zirconia caps & Sunday free checkups.',
+    inLanguage: 'en-IN',
+    isPartOf: { '@id': `${baseUrl}/#website` },
+    about: { '@id': `${baseUrl}/#dentist` },
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: `${baseUrl}/search-thumbnail.png`,
+      width: 800,
+      height: 800,
+      caption: 'Original Shekhar Dental Clinic — Dr. Prakash Thakur, Sagarpur East, New Delhi'
+    },
+    thumbnailUrl: `${baseUrl}/search-thumbnail.png`,
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['.dental-hero-title', '.dental-hero-description', 'h1', 'h2']
     }
   };
 
@@ -356,6 +385,7 @@ export default function JsonLd() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToBraces) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(sundayEventSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeWebPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeBreadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appointmentPageSchema) }} />

@@ -175,6 +175,22 @@ img {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
 }
 
+.btn-outline {
+  background: #f4f8ff;
+  color: var(--primary-dark);
+  border: 2px solid var(--primary);
+  box-shadow: 0 3px 12px rgba(44, 90, 160, 0.1);
+}
+
+.btn-outline:hover,
+.btn-outline:focus-visible {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #ffffff;
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(44, 90, 160, 0.35);
+}
+
 .btn-outline-white {
   background: transparent;
   color: #ffffff;

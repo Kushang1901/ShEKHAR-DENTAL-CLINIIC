@@ -44,7 +44,7 @@ export default function Navbar() {
         fontSize: '0.84rem',
         lineHeight: '1.5',
       }}>
-        <div className="container" style={{
+        <div className="container" data-nosnippet style={{
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -77,7 +77,7 @@ export default function Navbar() {
         boxShadow: isScrolled ? '0 2px 20px rgba(30,60,114,0.10)' : 'none',
         transition: 'box-shadow 0.3s ease, border-color 0.3s ease',
       }}>
-        <div className="container" style={{
+        <div className="container" data-nosnippet style={{
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
