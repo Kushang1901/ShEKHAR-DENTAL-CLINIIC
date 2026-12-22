@@ -66,7 +66,7 @@ export default function JsonLd() {
       postalCode: clinicInfo.address.postalCode,
       addressCountry: 'IN'
     },
-    image: `${baseUrl}/images/mama.jpg`,
+    image: `${baseUrl}/images/mama.webp`,
     url: `${baseUrl}/team`
   };
 
@@ -108,9 +108,9 @@ export default function JsonLd() {
     url: baseUrl,
     logo: `${baseUrl}/logo.png`,
     image: [
-      `${baseUrl}/background.png`, `${baseUrl}/logo.png`,
-      `${baseUrl}/gallery/dental_procedure.png`, `${baseUrl}/gallery/implant_procedure.png`,
-      `${baseUrl}/gallery/orthodontic.png`, `${baseUrl}/gallery/cosmetic.png`
+      `${baseUrl}/background.webp`, `${baseUrl}/logo.png`,
+      `${baseUrl}/gallery/dental_procedure.webp`, `${baseUrl}/gallery/implant_procedure.webp`,
+      `${baseUrl}/gallery/orthodontic.webp`, `${baseUrl}/gallery/cosmetic.webp`
     ],
     telephone: clinicInfo.phoneNumbers.map((p) => p.value),
     email: clinicInfo.email,

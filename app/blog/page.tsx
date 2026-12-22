@@ -36,13 +36,13 @@ export const metadata: Metadata = {
     title: 'Dental Health Blog & Insights | Shekhar Dental Clinic Delhi',
     description: 'Expert dental care guides written by Dr. Prakash Thakur BDS, MIDA. Dental implants, painless RCT, braces, zirconia crowns, and oral health in Sagarpur, Delhi.',
     url: 'https://shekhardental.in/blog',
-    images: ['/gallery/implant_procedure.png'],
+    images: ['/gallery/implant_procedure.webp'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Dental Blog | Dr. Prakash Thakur | Shekhar Dental Clinic',
     description: 'Authoritative dental guides and tips from Lead Dental Surgeon Dr. Prakash Thakur.',
-    images: ['/gallery/implant_procedure.png'],
+    images: ['/gallery/implant_procedure.webp'],
   },
 };
 
@@ -241,7 +241,7 @@ export default function BlogListingPage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/cartoon_tooth_blog.jpg"
+                  src="/cartoon_tooth_blog.webp"
                   alt="Cartoon Tooth Reading and Writing Dental Health Blog — Shekhar Dental Clinic"
                   style={{
                     width: '100%',

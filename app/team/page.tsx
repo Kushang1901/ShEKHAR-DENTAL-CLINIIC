@@ -194,7 +194,7 @@ export default function TeamPage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/cartoon_doctor_teeth_team.jpg"
+                  src="/cartoon_doctor_teeth_team.webp"
                   alt="Cartoon Teeth Dental Specialists Team in Doctor Coats — Shekhar Dental"
                   style={{
                     width: '100%',

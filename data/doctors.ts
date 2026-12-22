@@ -18,7 +18,7 @@ export const doctorsData: DoctorMember[] = [
     experience: "15+ Years",
     specialties: ["Practice Management", "General Dentistry", "Complex Rehabilitations", "Patient Care"],
     description: "Dr. Prakash Thakur (Doctor Prakash Thakur) is the Founder & Lead Dental Surgeon at SHEKHAR DENTAL AND ORTHODONTIC CENTRE with over 15 years of clinical expertise, dedicated to bringing painless, ethical and world-class dental care to patients in Sagarpur, New Delhi.",
-    image: "/images/mama.jpg",
+    image: "/images/mama.webp",
     imagePosition: "center 38%",
     icon: "crown"
   },
@@ -29,7 +29,7 @@ export const doctorsData: DoctorMember[] = [
     experience: "10+ Years",
     specialties: ["Braces Treatment", "Clear Aligners", "Bite Correction", "Jaw Alignment"],
     description: "Specialist in modern orthodontics, dedicated to creating aesthetic smiles and correcting malocclusion using cutting-edge ceramic brackets and invisible aligners.",
-    image: "/gallery/dr.vivek.jpeg",
+    image: "/gallery/dr.vivek.webp",
     imagePosition: "center 50%",
     icon: "teeth"
   },
@@ -49,7 +49,7 @@ export const doctorsData: DoctorMember[] = [
     experience: "14+ Years",
     specialties: ["Treatment Planning", "Case Consultation", "Advanced Diagnostics", "Periodontal Care"],
     description: "Provides specialized guidance and comprehensive multidisciplinary treatment planning for intricate patient dental cases.",
-    image: "/images/mama.jpg",
+    image: "/images/mama.webp",
     imagePosition: "center 38%",
     icon: "stethoscope"
   }

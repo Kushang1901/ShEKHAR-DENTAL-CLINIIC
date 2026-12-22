@@ -1,6 +1,21 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
+import { Plus_Jakarta_Sans, DM_Sans } from 'next/font/google';
 import './globals.css';
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['500', '600', '700', '800'],
+  variable: '--font-display',
+  display: 'swap',
+});
+
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-body',
+  display: 'swap',
+});
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingContact from '@/components/FloatingContact';
@@ -151,14 +166,14 @@ export const metadata: Metadata = {
         type: 'image/png',
       },
       {
-        url: '/About_us_img.png',
+        url: '/About_us_img.webp',
         width: 1200,
         height: 630,
         alt: 'Dr. Prakash Thakur & Clinic Team - Shekhar Dental Clinic Delhi',
         type: 'image/png',
       },
       {
-        url: '/background.png',
+        url: '/background.webp',
         width: 1200,
         height: 630,
         alt: 'Shekhar Dental Operatory & Advanced Clinic Setup',
@@ -202,7 +217,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${plusJakartaSans.variable} ${dmSans.variable}`} suppressHydrationWarning>
       <head>
         {/* Bing & Microsoft Webmaster Tools verification */}
         <meta name="msvalidate.01" content="8CA0B8636020035C1FAD4EF19EE7540D" />
@@ -213,14 +228,6 @@ export default function RootLayout({
         <meta property="og:image:height" content="630" />
         <meta property="og:image:type" content="image/png" />
 
-        {/* LCP optimisation — preload first hero slide so browser fetches it immediately */}
-        <link
-          rel="preload"
-          as="image"
-          href="/hero/slide-1.webp"
-          type="image/webp"
-          fetchPriority="high"
-        />
         <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
         {/* DNS prefetch & preconnect for third-party origins */}
         <link rel="preconnect" href="https://translate.googleapis.com" />

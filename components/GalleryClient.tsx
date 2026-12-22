@@ -178,7 +178,7 @@ export default function GalleryClient() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/cartoon_tooth_gallery.jpg"
+                  src="/cartoon_tooth_gallery.webp"
                   alt="Cartoon Tooth Dental Showcase Photo Gallery — Shekhar Dental"
                   style={{
                     width: '100%',

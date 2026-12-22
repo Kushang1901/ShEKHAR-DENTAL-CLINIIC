@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { clinicInfo } from '@/data/clinicInfo';
 import { doctorsData } from '@/data/doctors';
-import HeroSlider from '@/components/HeroSlider';
+import DentalHero from '@/components/hero/DentalHero';
 import GoogleReviewsCarousel from '@/components/GoogleReviewsCarousel';
 import ServicesCarousel from '@/components/ServicesCarousel';
 import AnimatedCounter from '@/components/AnimatedCounter';
@@ -30,10 +30,9 @@ export default function HomePage() {
   return (
     <>
       {/* ─────────────────────────────────────────────
-          HERO — Client slider component (animations)
-          Server-rendered wrapper keeps FCP fast
+          HERO — Interactive 3D WebGL Dental Showcase
       ───────────────────────────────────────────── */}
-      <HeroSlider />
+      <DentalHero />
 
       {/* Stats Counter Section */}
       <section style={{ padding: '3.5rem 0', background: '#f8fafc' }}>

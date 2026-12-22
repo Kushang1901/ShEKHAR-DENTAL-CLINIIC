@@ -200,7 +200,7 @@ export default function AboutPage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/dental_chair_drawing.jpg"
+                  src="/dental_chair_drawing.webp"
                   alt="Modern Dental Chair Line Art Drawing — Shekhar Dental"
                   style={{
                     width: '100%',
@@ -267,7 +267,7 @@ export default function AboutPage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/About_us_img.png"
+                  src="/About_us_img.webp"
                   alt="Shekhar Dental Clinic Facility"
                   style={{ width: '100%', height: 'auto', display: 'block' }}
                 />

@@ -215,7 +215,7 @@ export default function ServicesPage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/cartoon_tooth_services.jpg"
+                  src="/cartoon_tooth_services.webp"
                   alt="Cartoon Tooth saying My Services — Shekhar Dental"
                   style={{
                     width: '100%',

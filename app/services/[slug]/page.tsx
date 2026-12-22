@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `https://shekhardental.in/services/${serviceSlug}`,
       images: [
         {
-          url: service.image || '/background.png',
+          url: service.image || '/background.webp',
           width: 1200,
           height: 630,
           alt: `${service.name} at Shekhar Dental Clinic Delhi`,
@@ -81,7 +81,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: 'summary_large_image',
       title: `${service.name} in Delhi | Shekhar Dental Clinic`,
       description,
-      images: [service.image || '/background.png'],
+      images: [service.image || '/background.webp'],
     },
   };
 }

@@ -87,9 +87,9 @@ export default function Navbar() {
           {/* Brand Logo */}
           <Link href="/" onClick={close} style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none', flexShrink: 0 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo.png" alt="Shekhar Dental Logo" style={{ height: '42px', width: 'auto', objectFit: 'contain' }} />
+            <img src="/logo.webp" alt="Shekhar Dental Logo" style={{ height: '42px', width: 'auto', objectFit: 'contain' }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/navbar.png" alt="Shekhar Dental & Orthodontic Center" style={{ height: '32px', width: 'auto', objectFit: 'contain', maxWidth: '220px' }} />
+            <img src="/navbar.webp" alt="Shekhar Dental & Orthodontic Center" style={{ height: '32px', width: 'auto', objectFit: 'contain', maxWidth: '220px' }} />
           </Link>
 
           {/* Desktop Nav */}
@@ -201,9 +201,9 @@ export default function Navbar() {
         }}>
           <Link href="/" onClick={close} style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo.png" alt="Shekhar Dental Logo" style={{ height: '36px', width: 'auto', objectFit: 'contain' }} />
+            <img src="/logo.webp" alt="Shekhar Dental Logo" style={{ height: '36px', width: 'auto', objectFit: 'contain' }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/navbar.png" alt="Shekhar Dental & Orthodontic Center" style={{ height: '26px', width: 'auto', objectFit: 'contain', maxWidth: '180px' }} />
+            <img src="/navbar.webp" alt="Shekhar Dental & Orthodontic Center" style={{ height: '26px', width: 'auto', objectFit: 'contain', maxWidth: '180px' }} />
           </Link>
           <button onClick={close} aria-label="Close menu" style={{
             background: '#f1f5f9', border: '1px solid #e2e8f0', color: '#475569',

@@ -66,10 +66,10 @@ export default function Footer() {
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '1.2rem' }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/logo.png" alt="Shekhar Dental Logo" style={{ height: '44px', width: 'auto', objectFit: 'contain' }} />
+              <img src="/logo.webp" alt="Shekhar Dental Logo" style={{ height: '44px', width: 'auto', objectFit: 'contain' }} />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/footer.png"
+                src="/footer.webp"
                 alt="Shekhar Dental & Orthodontic Center"
                 style={{ height: '36px', width: 'auto', objectFit: 'contain', maxWidth: '240px' }}
               />

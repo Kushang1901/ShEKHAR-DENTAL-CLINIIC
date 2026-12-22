@@ -186,7 +186,7 @@ export default function ContactClient() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/cartoon_tooth_contact.jpg"
+                  src="/cartoon_tooth_contact.webp"
                   alt="Cartoon Tooth Talking on Telephone — Shekhar Dental Helpline"
                   style={{
                     width: '100%',

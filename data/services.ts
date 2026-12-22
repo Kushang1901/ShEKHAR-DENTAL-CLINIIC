@@ -52,7 +52,7 @@ export const servicesData: DentalService[] = [
     price: "₹25,000",
     shortDescription: "Permanent solution for missing teeth with biocompatible titanium implants.",
     fullDescription: "Permanent solution for missing teeth with titanium implants that integrate with your jawbone. Restore your smile with natural-looking, durable teeth replacements designed to last a lifetime.",
-    image: "/services/dental_implants.png",
+    image: "/services/dental_implants.webp",
     features: [
       "Permanent tooth replacement",
       "Titanium implant posts",
@@ -67,7 +67,7 @@ export const servicesData: DentalService[] = [
     price: "₹2,500 per cap",
     shortDescription: "Porcelain fused to metal crowns providing strength and natural aesthetics.",
     fullDescription: "Porcelain fused to metal crowns providing strength and aesthetics. Ideal for restoring damaged teeth with durable, natural-looking caps that withstand heavy biting forces.",
-    image: "/services/pfmcrown&bridges.png",
+    image: "/services/pfmcrown&bridges.webp",
     features: [
       "Porcelain fused to metal",
       "High strength and durability",
@@ -81,7 +81,7 @@ export const servicesData: DentalService[] = [
     price: "₹5,000 per cap",
     shortDescription: "Metal-free single crown with superior aesthetics and natural translucency.",
     fullDescription: "Metal-free single crown with superior aesthetics and biocompatibility. Perfect for front and back teeth restoration with lifelike translucency and unmatched strength.",
-    image: "/services/zirconia cap.png",
+    image: "/services/zirconia cap.webp",
     features: [
       "100% metal-free biocompatible",
       "Superior premium aesthetics",
@@ -96,7 +96,7 @@ export const servicesData: DentalService[] = [
     price: "₹3,000",
     shortDescription: "Custom-made oral appliance to protect teeth against bruxism and clenching.",
     fullDescription: "Custom-made night guards to protect your teeth from grinding and clenching during sleep. Prevent tooth damage, enamel erosion, and TMJ/jaw muscle pain.",
-    image: "/services/night_guard.png",
+    image: "/services/night_guard.webp",
     features: [
       "Custom-fitted comfortable design",
       "Prevents enamel wear & grinding",
@@ -110,7 +110,7 @@ export const servicesData: DentalService[] = [
     price: "₹1,000",
     shortDescription: "Tooth-colored laser fillings that blend seamlessly with natural enamel.",
     fullDescription: "Tooth-colored laser fillings for cavities that blend seamlessly with natural teeth. A quick, painless procedure with excellent bond strength and durability.",
-    image: "/services/composite_filling.png",
+    image: "/services/composite_filling.webp",
     features: [
       "Tooth-colored resin material",
       "Laser precision cavity prep",
@@ -124,7 +124,7 @@ export const servicesData: DentalService[] = [
     price: "₹2,500",
     shortDescription: "Pain-free rotary endodontic therapy to save infected or severely damaged teeth.",
     fullDescription: "Pain-free root canal therapy to save severely damaged or infected teeth. Utilizing modern rotary endodontics to preserve your natural tooth structure comfortably.",
-    image: "/services/root_canaltreatment.png",
+    image: "/services/root_canaltreatment.webp",
     features: [
       "Immediate pain & infection relief",
       "Saves your natural tooth",
@@ -139,7 +139,7 @@ export const servicesData: DentalService[] = [
     price: "₹1,000",
     shortDescription: "Professional deep cleaning using ultrasonic waves for gum health and stain removal.",
     fullDescription: "Professional deep cleaning using ultrasonic technology to remove stubborn calculus, tartar, plaque, and stains. Essential for gum health and preventing periodontitis.",
-    image: "/services/ultra_sonic.png",
+    image: "/services/ultra_sonic.webp",
     features: [
       "Gentle ultrasonic wave technology",
       "Thorough plaque & calculus removal",
@@ -153,7 +153,7 @@ export const servicesData: DentalService[] = [
     price: "₹5,000",
     shortDescription: "Safe extraction of impacted or misaligned wisdom teeth with minimal discomfort.",
     fullDescription: "Safe extraction of impacted or problematic wisdom teeth using advanced surgical techniques. Minimizes discomfort, protects surrounding molars, and ensures quick recovery.",
-    image: "/services/surgical_wisdom.png",
+    image: "/services/surgical_wisdom.webp",
     features: [
       "Advanced oral surgical precision",
       "Minimally invasive technique",
@@ -167,7 +167,7 @@ export const servicesData: DentalService[] = [
     price: "₹2,00,000",
     shortDescription: "Full-mouth rehabilitation with secure implant-anchored prosthetic arch.",
     fullDescription: "Complete full-mouth rehabilitation for patients with missing teeth. Secure, comfortable dentures anchored firmly by dental implants for optimal stability and natural chewing power.",
-    image: "/services/implant_based.png",
+    image: "/services/implant_based.webp",
     features: [
       "Complete full mouth rehabilitation",
       "Solid implant-supported stability",
@@ -181,7 +181,7 @@ export const servicesData: DentalService[] = [
     price: "₹30,000",
     shortDescription: "Comprehensive orthodontic alignment for crowded, spaced, or misaligned teeth.",
     fullDescription: "Comprehensive orthodontic treatment to straighten uneven or misaligned teeth. Modern metal, ceramic braces and clear aligners for effective smile aesthetics and bite correction.",
-    image: "/services/braces_treatment.png",
+    image: "/services/braces_treatment.webp",
     features: [
       "Modern orthodontic systems & brackets",
       "Corrects crowding, gaps & overbite",
@@ -196,7 +196,7 @@ export const servicesData: DentalService[] = [
     price: "₹15,000",
     shortDescription: "Custom fabricated partial or complete dentures for effortless smile restoration.",
     fullDescription: "Effective replacement for one or more missing teeth. Designed to restore function and youthful facial structure, while being easy to remove, clean, and maintain.",
-    image: "/services/removable_dentures.png",
+    image: "/services/removable_dentures.webp",
     features: [
       "Cost-effective restoration option",
       "Lightweight comfortable fit",
@@ -210,7 +210,7 @@ export const servicesData: DentalService[] = [
     price: "₹8,000",
     shortDescription: "Professional laser whitening procedure for brilliant, stain-free radiant teeth.",
     fullDescription: "Professional teeth whitening procedure that removes stubborn discoloration and brightens yellowed enamel, giving you a remarkably whiter, radiant smile in 45 minutes.",
-    image: "/services/dental_bleech.png",
+    image: "/services/dental_bleech.webp",
     features: [
       "Safe enamel-friendly bleaching agents",
       "Lifts deep stains and discoloration",

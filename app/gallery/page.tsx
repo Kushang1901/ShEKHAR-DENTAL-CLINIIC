@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     title: 'Dental Gallery & Smile Transformations | Shekhar Dental Clinic Delhi',
     description: 'Explore real patient surgical results, cosmetic smile makeovers, and modern clinical equipment in Sagarpur, Delhi at Shekhar Dental Clinic.',
     url: 'https://shekhardental.in/gallery',
-    images: ['/gallery/cosmetic.png'],
+    images: ['/gallery/cosmetic.webp'],
   },
 };
 

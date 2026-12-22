@@ -214,7 +214,7 @@ export default function AppointmentClient() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/cartoon_tooth_booking.jpg"
+                  src="/cartoon_tooth_booking.webp"
                   alt="Cartoon Tooth Filling Dental Appointment Form — Shekhar Dental"
                   style={{
                     width: '100%',
