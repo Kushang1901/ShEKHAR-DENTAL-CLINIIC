@@ -2,7 +2,8 @@
 .dental-hero-section{--u:min(calc(100vw/1717),1.05px);position:relative;overflow:hidden;width:100%;aspect-ratio:1717/792;max-height:832px;background:radial-gradient(ellipse 34% 60% at 72% 45%,#b4d5fb,transparent),linear-gradient(105deg,#fbfdff 20%,#e3f0fd 50%,#c3dbf8)}
 .dental-hero-wave-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .dental-hero-container{position:relative;width:100%;max-width:1800px;height:100%;margin:0 auto}
-.dental-hero-left{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;padding:calc(var(--u)*81) 0 0 calc(var(--u)*136)}
+.dental-hero-grid{height:100%}
+.dental-hero-left{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;height:100%;padding:0 0 calc(var(--u)*18) calc(var(--u)*136)}
 .dental-hero-badge{display:flex;align-items:center;gap:calc(var(--u)*16);height:calc(var(--u)*69);padding:0 calc(var(--u)*16) 0 calc(var(--u)*28);background:#fff;border:1px solid #dfe8fa;border-radius:99px;box-shadow:0 4px 18px #142f630f;
   font-size:calc(var(--u)*23);font-weight:700;letter-spacing:.02em;color:#1f305e;white-space:nowrap;margin-bottom:calc(var(--u)*48)}
 .dental-hero-badge svg{width:calc(var(--u)*26);height:auto}
@@ -53,11 +54,12 @@
 .dental-btn-primary{width:calc(var(--u)*286);background:#1257e0}
 .dental-btn-secondary{width:calc(var(--u)*304);border-color:#1b5fd9;color:#0a1f55}
 .dental-hero-ctas svg{width:calc(var(--u)*22)}
-.dental-hero-right{position:absolute;z-index:1;left:calc(var(--u)*880);top:0;width:calc(var(--u)*760);height:calc(var(--u)*792)}
+.dental-hero-right{position:absolute;z-index:1;left:calc(var(--u)*835);top:0;width:calc(var(--u)*845);height:100%}
 .dental-hero-fallback{display:grid;place-items:center;height:100%;font-size:8rem}
 @media (max-width:1024px){
   .dental-hero-section{--u:.95px;aspect-ratio:auto;max-height:none;padding-bottom:1.5rem}
-  .dental-hero-left{padding:2.5rem clamp(1.25rem,5vw,3rem) 1rem;max-width:780px;margin:0 auto;align-items:center;text-align:center}
+  .dental-hero-grid{height:auto}
+  .dental-hero-left{height:auto;padding:2.5rem clamp(1.25rem,5vw,3rem) 1rem;max-width:780px;margin:0 auto;align-items:center;text-align:center}
   .dental-hero-badge{height:auto;flex-wrap:wrap;justify-content:center;white-space:normal;padding:.45rem .85rem;font-size:.76rem;margin-bottom:1.35rem}
   .dental-hero-title{font-size:clamp(2.1rem,5.5vw,3.3rem);line-height:1.15;white-space:normal}
   .dental-hero-title br{display:none}

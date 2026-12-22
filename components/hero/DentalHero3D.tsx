@@ -29,7 +29,7 @@ function Scene({ mobile, still }: { mobile: boolean; still: boolean }) {
     ref.current.rotation.x = THREE.MathUtils.lerp(ref.current.rotation.x, -pointer.y * 0.05, 0.045);
   });
   return (
-    <group ref={ref} position={[-0.08, -0.06, 0]} scale={mobile ? 0.94 : 0.96}>
+    <group ref={ref} position={[-0.08, -0.04, 0]} scale={mobile ? 0.96 : 1.08}>
       <DentalTooth reducedMotion={still} mobile={mobile} />
       <DentalOrbit reducedMotion={still} />
       <DentalPlatform reducedMotion={still} />
