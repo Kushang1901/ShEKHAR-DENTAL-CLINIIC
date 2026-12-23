@@ -1,7 +1,7 @@
 'use client';
-import { Component, ReactNode, useEffect, useRef, useState } from 'react';
-import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Environment, Lightformer } from '@react-three/drei';
+import { Component, ReactNode, useEffect, useState } from 'react';
+import { Canvas, useThree } from '@react-three/fiber';
+import { Environment, Lightformer, OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 import DentalTooth from './DentalTooth';
 import DentalOrbit from './DentalOrbit';
@@ -22,14 +22,8 @@ function ResponsiveCamera({ mobile }: { mobile: boolean }) {
 }
 
 function Scene({ mobile, still }: { mobile: boolean; still: boolean }) {
-  const ref = useRef<THREE.Group>(null);
-  useFrame(({ pointer }) => {
-    if (!ref.current || still || mobile) return;
-    ref.current.rotation.y = THREE.MathUtils.lerp(ref.current.rotation.y, pointer.x * 0.1, 0.045);
-    ref.current.rotation.x = THREE.MathUtils.lerp(ref.current.rotation.x, -pointer.y * 0.05, 0.045);
-  });
   return (
-    <group ref={ref} position={[-0.08, -0.04, 0]} scale={mobile ? 0.96 : 1.08}>
+    <group position={[-0.08, -0.04, 0]} scale={mobile ? 0.96 : 1.08}>
       <DentalTooth reducedMotion={still} mobile={mobile} />
       <DentalOrbit reducedMotion={still} />
       <DentalPlatform reducedMotion={still} />
@@ -50,6 +44,7 @@ export default function DentalHero3D() {
   const [mobile, setMobile] = useState(false);
   const [still, setStill] = useState(false);
   const [contextLost, setContextLost] = useState(false);
+  const [dragging, setDragging] = useState(false);
 
   useEffect(() => {
     const m = window.matchMedia('(max-width: 1024px)');
@@ -68,6 +63,7 @@ export default function DentalHero3D() {
       <Canvas
         dpr={[1, mobile ? 1.5 : 2]}
         camera={{ position: [0, 0.3, 15.2], fov: 29 }}
+        style={{ cursor: dragging ? 'grabbing' : 'grab', touchAction: 'pan-y' }}
         gl={{
           antialias: !mobile,
           alpha: true,
@@ -117,6 +113,18 @@ export default function DentalHero3D() {
         </Environment>
 
         <Scene mobile={mobile} still={still} />
+        <OrbitControls
+          enableZoom={false}
+          enablePan={false}
+          enableDamping
+          dampingFactor={0.07}
+          rotateSpeed={mobile ? 0.65 : 0.75}
+          minPolarAngle={Math.PI * 0.32}
+          maxPolarAngle={Math.PI * 0.62}
+          target={[-0.08, 0.05, 0]}
+          onStart={() => setDragging(true)}
+          onEnd={() => setDragging(false)}
+        />
       </Canvas>
     </Boundary>
   );

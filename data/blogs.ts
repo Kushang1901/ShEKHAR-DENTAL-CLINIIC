@@ -67,7 +67,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'February 12, 2026',
     publishedTime: '2026-02-12T10:00:00+05:30',
@@ -149,7 +149,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'January 28, 2026',
     publishedTime: '2026-01-28T10:00:00+05:30',
@@ -227,7 +227,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'January 14, 2026',
     publishedTime: '2026-01-14T10:00:00+05:30',
@@ -310,7 +310,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'December 20, 2025',
     publishedTime: '2025-12-20T10:00:00+05:30',
@@ -390,7 +390,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'December 05, 2025',
     publishedTime: '2025-12-05T10:00:00+05:30',
@@ -469,7 +469,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'November 18, 2025',
     publishedTime: '2025-11-18T10:00:00+05:30',
@@ -545,7 +545,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'November 02, 2025',
     publishedTime: '2025-11-02T10:00:00+05:30',
@@ -623,7 +623,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'October 10, 2025',
     publishedTime: '2025-10-10T10:00:00+05:30',
@@ -702,7 +702,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'September 15, 2025',
     publishedTime: '2025-09-15T10:00:00+05:30',
@@ -806,7 +806,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'August 20, 2025',
     publishedTime: '2025-08-20T10:00:00+05:30',
@@ -887,7 +887,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'July 25, 2025',
     publishedTime: '2025-07-25T10:00:00+05:30',
@@ -968,7 +968,7 @@ export const blogsData: BlogPost[] = [
     author: {
       name: 'Dr. Prakash Thakur',
       role: 'Founder & Lead Dental Surgeon (BDS, MIDA) — DCI Reg. No. 2009-14382',
-      image: '/images/mama.webp',
+      image: '/images/dr-prakash-thakur.webp',
     },
     date: 'June 18, 2025',
     publishedTime: '2025-06-18T10:00:00+05:30',

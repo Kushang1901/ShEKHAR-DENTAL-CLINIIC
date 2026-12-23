@@ -264,8 +264,10 @@ export default function TeamPage() {
                 {/* Doctor Avatar / Photo Header */}
                 <div
                   style={{
-                    height: '280px',
-                    background: 'linear-gradient(135deg, #0f172a 0%, #1e3c72 100%)',
+                    height: '320px',
+                    background: doc.imageFit === 'contain'
+                      ? 'linear-gradient(135deg, #f0f6ff 0%, #ffffff 100%)'
+                      : 'linear-gradient(135deg, #0f172a 0%, #1e3c72 100%)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -283,19 +285,21 @@ export default function TeamPage() {
                         style={{
                           width: '100%',
                           height: '100%',
-                          objectFit: 'cover',
+                          objectFit: doc.imageFit || 'cover',
                           objectPosition: doc.imagePosition || 'center 20%',
                           transition: 'transform 0.4s ease',
                         }}
                       />
-                      <div
-                        style={{
-                          position: 'absolute',
-                          inset: 0,
-                          background: 'linear-gradient(to top, rgba(15, 23, 42, 0.4) 0%, transparent 40%)',
-                          pointerEvents: 'none',
-                        }}
-                      />
+                      {doc.imageFit !== 'contain' && (
+                        <div
+                          style={{
+                            position: 'absolute',
+                            inset: 0,
+                            background: 'linear-gradient(to top, rgba(15, 23, 42, 0.4) 0%, transparent 40%)',
+                            pointerEvents: 'none',
+                          }}
+                        />
+                      )}
                     </>
                   ) : (
                     <div

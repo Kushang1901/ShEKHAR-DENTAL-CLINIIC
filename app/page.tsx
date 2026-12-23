@@ -303,43 +303,65 @@ export default function HomePage() {
       </section>
 
       {/* Doctor Spotlight Section */}
-      <section style={{ padding: '5rem 0', background: '#ffffff' }}>
+      <section style={{ padding: '4.5rem 0', background: '#ffffff' }}>
         <div className="container">
           <div
             style={{
-              background: 'linear-gradient(135deg, #1e3c72 0%, #2c5aa0 100%)',
+              background: 'linear-gradient(135deg, #163263 0%, #244f94 55%, #2f65b5 100%)',
               borderRadius: '24px',
               color: '#ffffff',
-              padding: '3.5rem',
+              padding: '2.5rem clamp(1.5rem, 4vw, 3.5rem)',
               display: 'flex',
               flexWrap: 'wrap',
               alignItems: 'center',
               justifyContent: 'space-between',
-              gap: '3rem',
+              gap: '2.5rem',
+              boxShadow: '0 20px 45px rgba(22, 50, 99, 0.22)',
+              position: 'relative',
+              overflow: 'hidden',
             }}
           >
-            <div style={{ flex: '1 1 450px' }}>
+            {/* Subtle decorative glow */}
+            <div
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                top: '-60px',
+                right: '-60px',
+                width: '320px',
+                height: '320px',
+                borderRadius: '50%',
+                background: 'radial-gradient(circle, rgba(103, 232, 249, 0.2) 0%, transparent 70%)',
+                pointerEvents: 'none',
+              }}
+            />
+
+            <div style={{ flex: '1 1 420px', position: 'relative', zIndex: 1 }}>
               <span
                 style={{
-                  background: 'rgba(255, 255, 255, 0.15)',
-                  color: '#67e8f9',
-                  padding: '6px 14px',
-                  borderRadius: '20px',
-                  fontSize: '0.85rem',
-                  fontWeight: 600,
+                  background: 'rgba(103, 232, 249, 0.16)',
+                  border: '1px solid rgba(103, 232, 249, 0.35)',
+                  color: '#a5f3fc',
+                  padding: '5px 14px',
+                  borderRadius: '99px',
+                  fontSize: '0.8rem',
+                  fontWeight: 700,
+                  letterSpacing: '0.06em',
                   textTransform: 'uppercase',
                   display: 'inline-block',
-                  marginBottom: '1rem',
+                  marginBottom: '0.85rem',
                 }}
               >
                 Lead Specialists
               </span>
-              <h2 style={{ fontSize: '2.5rem', color: '#ffffff', marginBottom: '1rem' }}>Meet Our Senior Dentists</h2>
-              <p style={{ color: 'rgba(255, 255, 255, 0.9)', fontSize: '1.1rem', lineHeight: '1.7', marginBottom: '2rem' }}>
+              <h2 style={{ fontSize: 'clamp(1.85rem, 3.4vw, 2.45rem)', color: '#ffffff', marginBottom: '0.75rem', lineHeight: 1.2 }}>
+                Meet Our Senior Dentists
+              </h2>
+              <p style={{ color: 'rgba(255, 255, 255, 0.88)', fontSize: '1.04rem', lineHeight: '1.65', marginBottom: '1.65rem', maxWidth: '580px' }}>
                 Led by Founder &amp; Lead Dental Surgeon Dr. Prakash Thakur, our clinical panel brings over 50 years of combined experience
                 across implantology, orthodontic bite correction, and endodontics.
               </p>
-              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+              <div style={{ display: 'flex', gap: '0.9rem', flexWrap: 'wrap' }}>
                 <Link href="/team" className="btn btn-white">
                   <Stethoscope size={18} color="#1e3c72" />
                   <span>View All Doctors</span>
@@ -351,65 +373,66 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div style={{ display: 'flex', justifyContent: 'center' }}>
+            <div style={{ display: 'flex', justifyContent: 'center', position: 'relative', zIndex: 1 }}>
               {doctorsData.slice(0, 1).map((doc) => (
-                <div
+                <Link
                   key={doc.id}
+                  href="/team"
                   style={{
-                    background: 'rgba(255, 255, 255, 0.12)',
-                    backdropFilter: 'blur(10px)',
-                    border: '1px solid rgba(255, 255, 255, 0.25)',
-                    padding: '2rem',
-                    borderRadius: '20px',
-                    width: '100%',
-                    maxWidth: '360px',
                     display: 'flex',
                     flexDirection: 'column',
-                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    gap: '0.75rem',
+                    textDecoration: 'none',
+                    background: 'rgba(255, 255, 255, 0.1)',
+                    backdropFilter: 'blur(10px)',
+                    border: '1px solid rgba(255, 255, 255, 0.28)',
+                    padding: '0.85rem',
+                    borderRadius: '22px',
+                    boxShadow: '0 16px 36px rgba(10, 25, 55, 0.3)',
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '0.8rem' }}>
-                    {doc.image ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={doc.image}
-                        alt={doc.name}
-                        style={{
-                          width: '52px',
-                          height: '52px',
-                          borderRadius: '50%',
-                          objectFit: 'cover',
-                          objectPosition: doc.imagePosition || 'center 38%',
-                          border: '2px solid rgba(255, 255, 255, 0.5)',
-                          flexShrink: 0,
-                        }}
-                      />
-                    ) : (
-                      <div
-                        style={{
-                          width: '52px',
-                          height: '52px',
-                          borderRadius: '50%',
-                          background: 'rgba(255, 255, 255, 0.2)',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          color: '#ffffff',
-                          flexShrink: 0,
-                        }}
-                      >
-                        <Stethoscope size={24} color="#ffffff" />
-                      </div>
-                    )}
-                    <div>
-                      <h3 style={{ color: '#ffffff', fontSize: '1.18rem', margin: 0 }}>{doc.name}</h3>
-                      <p style={{ color: '#67e8f9', fontSize: '0.85rem', fontWeight: 600, margin: '2px 0 0 0' }}>{doc.role}</p>
+                  {doc.image ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={doc.image}
+                      alt={doc.name}
+                      style={{
+                        width: 'clamp(220px, 22vw, 256px)',
+                        height: 'clamp(220px, 22vw, 256px)',
+                        borderRadius: '16px',
+                        objectFit: 'cover',
+                        objectPosition: 'center top',
+                        display: 'block',
+                        background: '#ffffff',
+                        border: '2px solid rgba(255, 255, 255, 0.55)',
+                      }}
+                    />
+                  ) : (
+                    <div
+                      style={{
+                        width: '240px',
+                        height: '240px',
+                        borderRadius: '16px',
+                        background: 'rgba(255, 255, 255, 0.2)',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        color: '#ffffff',
+                      }}
+                    >
+                      <Stethoscope size={48} color="#ffffff" />
                     </div>
+                  )}
+                  <div style={{ textAlign: 'center', padding: '0 0.25rem 0.15rem' }}>
+                    <h3 style={{ color: '#ffffff', fontSize: '1.08rem', fontWeight: 700, margin: 0, lineHeight: 1.25 }}>
+                      {doc.name}
+                    </h3>
+                    <p style={{ color: '#a5f3fc', fontSize: '0.82rem', fontWeight: 600, margin: '2px 0 0 0' }}>
+                      {doc.role}
+                    </p>
                   </div>
-                  <p style={{ color: 'rgba(255,255,255,0.85)', fontSize: '0.85rem', lineHeight: '1.5', margin: 0 }}>
-                    {doc.specialties.slice(0, 2).join(' • ')}
-                  </p>
-                </div>
+                </Link>
               ))}
             </div>
           </div>

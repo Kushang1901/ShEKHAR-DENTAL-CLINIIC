@@ -66,7 +66,7 @@ export default function JsonLd() {
       postalCode: clinicInfo.address.postalCode,
       addressCountry: 'IN'
     },
-    image: `${baseUrl}/images/mama.webp`,
+    image: `${baseUrl}/images/dr-prakash-thakur.webp`,
     url: `${baseUrl}/team`
   };
 
